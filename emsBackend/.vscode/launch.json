@@ -1,0 +1,14 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-EmsprojectApplication<ems>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.employeemanagement.emsproject.EmsprojectApplication",
+            "projectName": "ems",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}
